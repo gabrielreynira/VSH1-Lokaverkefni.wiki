@@ -1,4 +1,4 @@
-**### Verkáætlun**
+### **Verkáætlun**
 
 Hvað á að gera?
 
@@ -6,9 +6,9 @@ Hvenær á að framkvæma það?
 
 Hver framkvæmir verkið?
 
-**### Dagbók**
+### **Dagbók**
 
-**### Uppfærsla á verkefnastöðu**
+### **Uppfærsla á verkefnastöðu**
 
 ### **Greinargerð**
 
