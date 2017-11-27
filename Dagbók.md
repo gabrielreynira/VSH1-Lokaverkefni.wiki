@@ -26,6 +26,7 @@ Uppfærsla á verkefnastöðu
 Ég kláraði mína liði af ritgerðinni. Liður 5 og 6, sem fólst í sér mikill texti, og liður 7, þar sem ég fann myndir sem pössuðu við alla liðina. Á eftir heimildaskráningu fyrir ritgerðina.
 
 **Róbert**
+Ég kláraði liðina mína í ritgerðinni 1-4 og byrjaði vefsíðuna.
 
 ### **Greinargerð**
 
