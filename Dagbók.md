@@ -19,8 +19,11 @@ Báðir aðilar eiga hluta til í vefsíðuhönnuninni.
 ### **Dagbók**
 
 Uppfærsla á verkefnastöðu
+
 27.11.2017
+
 **Gabríel**
+
 **Róbert**
 
 ### **Greinargerð**
