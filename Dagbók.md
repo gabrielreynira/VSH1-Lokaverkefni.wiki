@@ -23,6 +23,7 @@ Uppfærsla á verkefnastöðu
 27.11.2017
 
 **Gabríel**
+Ég kláraði mína liði af ritgerðinni. Liður 5 og 6, sem fólst í sér mikill texti, og liður 7, þar sem ég fann myndir sem pössuðu við alla liðina. Á eftir heimildaskráningu fyrir ritgerðina.
 
 **Róbert**
 
