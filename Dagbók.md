@@ -7,9 +7,13 @@ Hvenær á að framkvæma það?
 Á næstu tveimur vikum(27.11.2017-11.12.2017)
 
 Hver framkvæmir verkið?
+
 Verkinu verður skipt milli vinnuaðila. 
+
 Gabríel framkvæmir liði 5, 6 og 8 í ritgerðinni.
+
 Róbert framkvæmir liði 1, 2, 3 og 4 í ritgerðinni.
+
 Báðir aðilar eiga hluta til í vefsíðuhönnuninni.
 
 ### **Dagbók**
