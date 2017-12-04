@@ -39,3 +39,8 @@ Hvernig gekk verkáætlunin eftir
 Samstarf og vinnuframlag
 
 Ef samstarf eða vinnuframlag er ekki eins og til var ætlast þá geta nemendur komið með útskýringar hver fyrir sig á sínum Github reikningi.
+
+# Heimildaskrá
+
+Hearthstone(video game). Sótt af: https://en.wikipedia.org/wiki/Hearthstone_(video_game)
+Hearthstone Wiki. Sótt af: https://hearthstone.gamepedia.com/Hearthstone_Wiki
