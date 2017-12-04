@@ -34,6 +34,9 @@ Uppfærsla á verkefnastöðu
 Hef uppgötvað að ég fór einhvern vegin að því að yfirrita ritgerðina mína sem ég eyddi síðasta tíma í. Hef misst allt traust í github, er byrjaður að nota google drive.
 ### **Greinargerð**
 
+**Róbert**
+kláriði vefsíðuna, vantar bara fínpússa hana,
+
 Hvernig gekk verkáætlunin eftir
 
 Samstarf og vinnuframlag
