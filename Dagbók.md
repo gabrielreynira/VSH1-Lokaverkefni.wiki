@@ -28,6 +28,10 @@ Uppfærsla á verkefnastöðu
 **Róbert**
 Ég kláraði liðina mína í ritgerðinni 1-4 og byrjaði vefsíðuna.
 
+04.12.2017
+
+**Gabríel**
+Hef uppgötvað að ég fór einhvern vegin að því að yfirrita ritgerðina mína sem ég eyddi síðasta tíma í. Hef misst allt traust í github, er byrjaður að nota google drive.
 ### **Greinargerð**
 
 Hvernig gekk verkáætlunin eftir
